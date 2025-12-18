@@ -1,6 +1,5 @@
 # Superstore-Sales-Analysis
 
-# Superstore Sales Analysis
 > **Solving the "High Revenue, Low Profit" Mystery**
 
 ## What is this?
